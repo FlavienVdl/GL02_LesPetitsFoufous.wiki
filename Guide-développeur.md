@@ -7,7 +7,6 @@ Les fichiers définissants le modèle sont situés dans le répertoire *utils*. 
 
 ### Creneau
 Le type-objet Creneau est celui au centre du programme.
-
 Il contient 6 attributs :
 - ue
 - type
@@ -15,6 +14,20 @@ Il contient 6 attributs :
 - horaire
 - salle
 - nbPlaces 
+
+Une méthode **estEnConflit** est définie et permet de déterminer si deux créneaux se chevauchent.
+
+### EnsembleCreneau
+
+Ce type-objet contient un ensemble, ce qui permet de avoir de créneaux doublons.
+Il permet de réaliser différentes opérations sur un ensemble de créneaux : 
+- addCreneau : Ajoute un créneau si il en conflit avec aucun autre créneau de l'ensemble
+- hasCreneau : Dis si un créneau est présent dans l'ensemble
+- cardCreneaux : Renvoie le nombre de créneaux de l'ensemble
+- unionCreneaux : Renvoie l'union de deux ensembles de créneaux
+- interCreneaux : Renvoie les créneaux communs à deux ensembles
+- getCreneauxUE : Récupère les créneaux concernant une UE spécifique
+- getCreneaux : Renvoie les créneaux de l'ensemble
 
 ## Le Parser
 
