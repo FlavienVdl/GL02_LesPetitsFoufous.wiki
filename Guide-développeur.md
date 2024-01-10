@@ -1,7 +1,19 @@
 Cette page du Wiki est destinée à guider les futurs collaborateurs de ce projet. Il décrira dans un premier temps l'organisation globale du projet et les différents fichiers qui la compose, puis dans un second temps il énoncera différentes pistes d'évolution du projet à moyen terme. 
 
 # Organisation du programme
-##Le modèle
+## Le modèle
+### Localisation
+Les fichiers définissants le modèle sont situés dans le répertoire *utils*. Ils sont appelés dans le parser pour construire des objets à partir des données brutes.
+
+### Creneau
+Le type-objet Creneau est celui au centre du programme. 
+Il contient 6 attributs :
+- ue
+- type
+- indexSousGroupe
+- horaire
+- salle
+- nbPlaces 
 
 ## Le Parser
 
