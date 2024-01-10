@@ -6,7 +6,7 @@ Cette page du Wiki est destinée à guider les futurs collaborateurs de ce proje
 Les fichiers définissants le modèle sont situés dans le répertoire *utils*. Ils sont appelés dans le parser pour construire des objets à partir des données brutes.
 
 ### Creneau
-Le type-objet Creneau est celui au centre du programme. 
+Le type-objet Creneau est celui au centre du programme. \n
 Il contient 6 attributs :
 - ue
 - type
