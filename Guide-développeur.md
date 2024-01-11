@@ -1,3 +1,4 @@
+# Objectif de ce guide
 Cette page du Wiki est destinée à guider les futurs collaborateurs de ce projet. Il décrira dans un premier temps l'organisation globale du projet et les différents fichiers qui la compose, puis dans un second temps il énoncera différentes pistes d'évolution du projet à moyen terme. 
 
 # Organisation du programme
