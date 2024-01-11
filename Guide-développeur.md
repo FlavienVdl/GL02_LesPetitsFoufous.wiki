@@ -29,7 +29,8 @@ Il permet de réaliser différentes opérations sur un ensemble de créneaux :
 - getCreneauxUE : Récupère les créneaux concernant une UE spécifique
 - getCreneaux : Renvoie les créneaux de l'ensemble
 
-## Le Parser
+## Le parser
+Situé dans *utils*, ce fichier permet de transformer le contenu d'un fichier .cru en ensemble de créneau. Il est appelé au début de l'exécution de chaque commande manipulant des données CRU.
 
 ## Le point d'entrée du programme : index.js
 Ce fichier présent est le point d'entrée de la plupart des projets web. 
@@ -40,8 +41,17 @@ Il défini les différentes commandes que l'on peut appeler. La plupart des comm
 Situés dans le dossier *commands* et importés au début de l'index, ces fichiers contiennent les méthodes spécifiques à leur commande associée. 
 
 ### Méthodes
-Dans chacun de ces fichiers une méthode principale est définie et est appelée dans l'index. Elle s'occupe alors du traitement de données en factorisant les tâches par sous-méthodes. La méthode principale peut réaliser de nombreuses actions comme renvoyer la chaine qui sera affichée, générer un fichier ou encore interagir de manière persistante avec les données mises en paramètre.
-
-## Les dépendances
+Dans chacun de ces fichiers une méthode principale est définie et est appelée dans l'index. Elle s'occupe alors du traitement de données en factorisant les tâches par sous-méthodes. La méthode principale peut réaliser de nombreuses actions comme renvoyer la chaîne qui sera affichée, générer un fichier ou encore interagir de manière persistante avec les données mises en paramètre.
 
 # Pistes d'évolution à moyen terme
+## Amélioration de l'interface utilisateur
+- Passage de CLI à GUI (ajout d'une interface graphique)
+- Ajout de visualisations interactives.
+## API REST
+- Centralisation des données au sein d'un API.
+- Possibilité d'envoyer des requêtes vers cette API.
+## Extension des fonctionnalités
+- Couverture d'un maximum de fonctionnalités.
+## Tests unitaires
+- Ajout de tests unitaires automatisés (Jasmine par exemple)
+- Intégration continue pour assurer la stabilité du code
